@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India IPO Anchor Lock-in Calendar (open data) | IPO Scouter</title>
+<meta name="description" content="Open CSV and calendar file of anchor investor lock-in expiry dates for Indian IPOs: 30-day and 90-day unlock dates, CC BY 4.0, updated monthly.">
+<link rel="canonical" href="https://iposcouter.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "India IPO Anchor Lock-in Calendar",
+  "description": "Dates when anchor investors in Indian IPOs can first sell their shares: the 30-day and 90-day unlock dates after anchor allotment, with allotment date, anchor book size where disclosed, issue price and listing-day open. Built from offer documents and registrar and exchange notices.",
+  "url": "https://iposcouter.github.io/",
+  "sameAs": "https://github.com/iposcouter/india-ipo-anchor-lockin-calendar",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "keywords": ["India", "IPO", "anchor investors", "lock-in", "NSE", "BSE", "SEBI"],
+  "spatialCoverage": "India",
+  "temporalCoverage": "2026-09-28/..",
+  "creator": {"@type": "Organization", "name": "IPO Scouter", "url": "https://iposcouter.com/"},
+  "distribution": [
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/iposcouter/india-ipo-anchor-lockin-calendar/main/anchor_lockin_calendar.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/calendar", "contentUrl": "https://raw.githubusercontent.com/iposcouter/india-ipo-anchor-lockin-calendar/main/anchor_lockin_calendar.ics"}
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0a1120; color: #e2e8f5; font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 12px; color: #fff; }
+  h2 { font-size: 1.15rem; margin: 36px 0 10px; color: #fff; }
+  p, li { color: #b8c2d6; }
+  a { color: #3ef0a0; }
+  a:focus-visible { outline: 2px solid #ffb547; outline-offset: 2px; }
+  .lede { font-size: 1.08rem; color: #d3dbea; }
+  .card { background: #111c30; border: 1px solid #22304a; border-radius: 12px; padding: 18px 20px; margin: 24px 0; }
+  .card ul { margin: 0; padding-left: 20px; }
+  code { background: #0c1424; padding: 1px 6px; border-radius: 6px; color: #e2e8f5; }
+  .fine { font-size: .85rem; color: #8a96ad; margin-top: 40px; border-top: 1px solid #22304a; padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>India IPO Anchor Lock-in Calendar</h1>
+  <p class="lede">A free table of the dates when anchor investors in Indian IPOs are first allowed to sell. Half of an anchor's shares unlock 30 days after allotment and the rest after 90 days, for issues that opened from April 2022 onwards. Those dates are easy to miss in a long offer document, so we keep them in one file.</p>
+
+  <div class="card">
+    <ul>
+      <li><a href="https://github.com/iposcouter/india-ipo-anchor-lockin-calendar">Source repository on GitHub</a> (data dictionary, changelog, issues)</li>
+      <li><a href="https://raw.githubusercontent.com/iposcouter/india-ipo-anchor-lockin-calendar/main/anchor_lockin_calendar.csv">Download the CSV</a></li>
+      <li><a href="https://raw.githubusercontent.com/iposcouter/india-ipo-anchor-lockin-calendar/main/anchor_lockin_calendar.ics">Add the .ics file to your calendar</a> (one event per unlock date)</li>
+    </ul>
+  </div>
+
+  <h2>What the first release covers</h2>
+  <p>31 issues (25 mainboard and 6 SME) with anchor allotments between 28 September and 23 November 2026, which gives 62 unlock dates. Each row has the allotment date, both unlock dates, the anchor book size where it was disclosed, the issue price and the listing-day open.</p>
+
+  <h2>How it is put together</h2>
+  <p>Dates come from offer documents and from registrar and exchange notices. Every unlock date is marked either as stated in the offer document or as calculated (allotment date plus 30 or 90 calendar days). Anchor book sizes are marked as confirmed from a filing or reported in the media. A few books were never disclosed, and those cells are left empty rather than estimated.</p>
+
+  <h2>Updates and reuse</h2>
+  <p>A new release goes out at the start of each month. The data is under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, so you can reuse it with credit to IPO Scouter. If you spot a wrong date, opening an issue on the repository is the quickest way to get it fixed.</p>
+  <p>The same dates, with notes on each upcoming unlock, are on <a href="https://iposcouter.com/anchor-lock-in-dates/">IPO Scouter's anchor lock-in page</a>.</p>
+
+  <p class="fine">Published by <a href="https://iposcouter.com/">IPO Scouter</a>, an independent IPO data site. For research only, not investment advice. IPO Scouter is not registered with SEBI.</p>
+</main>
+</body>
+</html>
