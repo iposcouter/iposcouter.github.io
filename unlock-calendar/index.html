@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upcoming IPO anchor unlocks, IPO Scouter</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#111827;font:400 15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.box{border:1px solid #E5E7EB;border-radius:12px;overflow:hidden}
+header{padding:16px}
+h1{font-size:18px;line-height:1.3;margin:0 0 4px}
+p{margin:0;color:#4B5563;font-size:13px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:12px;padding:12px 16px;border-top:1px solid #E5E7EB;align-items:start}
+.d{font-weight:700}.n{font-weight:700;overflow-wrap:anywhere}
+.s{display:block;font-weight:400;font-size:12px;color:#4B5563}
+.v{text-align:right;font-weight:700;white-space:nowrap}
+footer{padding:12px 16px;border-top:1px solid #E5E7EB;background:#F7F8FA}
+footer p+p{margin-top:6px}
+a{color:#0A7A52;font-weight:700}
+a:focus-visible{outline:2px solid #0A7A52;outline-offset:2px}
+</style></head><body>
+<section class="box" aria-labelledby="t">
+<header><h1 id="t">Next IPO anchor unlocks</h1><p>First trading session after each lock-in ends, and half the anchor book at issue price.</p></header>
+<ol id="list"></ol>
+<footer><p>Shares become free to sell; that does not mean they will be sold. Values are calculated. Information only, not advice.</p>
+<p>Data as of 22 Dec 2026. Source: <a href="https://iposcouter.com/anchor-lock-in-dates/" target="_blank" rel="noopener">IPO Scouter anchor lock-in dates</a></p></footer>
+</section>
+<script>
+{
+// lock-in end, first session, IPO, segment, tranche days, half book in Rs crore, anchor book label, allotment date status
+const rows=[
+["2026-12-23", "2026-12-23", "Crystal Crop Protection", "Mainboard", "30", 67.98, "Confirmed", "Finalised"],
+["2026-12-25", "2026-12-28", "Mahanadi Coalfields", "Mainboard", "30", 1147.63, "Confirmed", "Finalised"],
+["2026-12-27", "2026-12-28", "Elevate Campuses", "Mainboard", "90", 472.5, "Confirmed", "Finalised"],
+["2026-12-27", "2026-12-28", "Swastika Infra", "Mainboard", "90", 24.13, "Confirmed", "Finalised"],
+["2026-12-27", "2026-12-28", "Armee Infotech", "Mainboard", "90", 19.97, "Confirmed", "Finalised"],
+["2026-12-28", "2026-12-28", "Moneyview", "Mainboard", "90", 163.75, "Confirmed", "Finalised"],
+["2026-12-28", "2026-12-28", "A-One Steels India", "Mainboard", "90", 60.45, "Confirmed", "Finalised"],
+["2026-12-29", "2026-12-29", "Acevector (Snapdeal)", "Mainboard", "90", 94.5, "Confirmed", "Finalised"],
+["2026-12-29", "2026-12-29", "Orient Cables India", "Mainboard", "90", 82.8, "Confirmed", "Finalised"],
+["2026-12-29", "2026-12-29", "Runwal Enterprises", "Mainboard", "90", 74.48, "Confirmed", "Finalised"],
+["2026-12-29", "2026-12-29", "German Green Steel and Power", "Mainboard", "90", 45.59, "Confirmed", "Finalised"],
+["2026-12-30", "2026-12-30", "SRIT India", "Mainboard", "90", 32.76, "Confirmed", "Finalised"],
+["2026-12-30", "2026-12-30", "Shah Investors Home", "Mainboard", "90", 13.53, "Confirmed", "Finalised"],
+["2026-12-31", "2026-12-31", "Foodlink F&B Holdings (India)", "Mainboard", "30", 81.0, "Reported", "Finalised"],
+["2027-01-03", "2027-01-04", "Matangi Rubber", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-04", "2027-01-04", "Shree TNB Polymers", "SME", "90", 4.52, "Confirmed", "Finalised"],
+["2027-01-06", "2027-01-06", "Swara Baby Products", "Mainboard", "30", 119.81, "Reported", "Finalised"],
+["2027-01-06", "2027-01-06", "Monomark Engineering", "Mainboard", "30", 26.3, "Reported", "Finalised"],
+["2027-01-07", "2027-01-07", "Encube Ethicals", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-08", "2027-01-08", "Integris Medtech", "Mainboard", "30", 250.34, "Confirmed", "Finalised"],
+["2027-01-08", "2027-01-08", "TMC Transformers (India)", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-08", "2027-01-08", "Travelstack Tech", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-10", "2027-01-11", "Milestone Gears", "Mainboard", "30", 146.25, "Reported", "Finalised"],
+["2027-01-13", "2027-01-13", "InCred Holdings", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-13", "2027-01-13", "Veritas Finance", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-14", "2027-01-14", "HD Fire Protect", "Mainboard", "90", 106.56, "Confirmed", "Scheduled"],
+["2027-01-14", "2027-01-14", "Vaibhav Vyapaar", "SME", "90", 5.94, "Confirmed", "Scheduled"],
+["2027-01-15", "2027-01-15", "PRISM (OYO)", "Mainboard", "30", 753.5, "Reported", "Finalised"],
+["2027-01-15", "2027-01-15", "Atomberg Technologies", "Mainboard", "30", null, "Not stated", "Finalised"],
+["2027-01-17", "2027-01-18", "Fusion CX", "Mainboard", "90", 157.95, "Confirmed", "Finalised"],
+["2027-01-17", "2027-01-18", "Ravita Engineering Services", "SME", "90", 16.51, "Confirmed", "Finalised"],
+["2027-01-19", "2027-01-19", "Zetwerk", "Mainboard", "90", 1125.6, "Confirmed", "Finalised"],
+["2027-01-19", "2027-01-19", "Bonfiglioli Transmissions", "Mainboard", "90", 379.63, "Confirmed", "Finalised"],
+["2027-01-19", "2027-01-19", "Tonbo Imaging India", "Mainboard", "90", 127.7, "Confirmed", "Finalised"],
+["2027-01-19", "2027-01-19", "Sahajanand Medical Technologies", "Mainboard", "90", 70.03, "Confirmed", "Finalised"],
+["2027-01-19", "2027-01-19", "Shellz India", "SME", "90", 8.1, "Confirmed", "Finalised"],
+["2027-01-20", "2027-01-20", "Svatantra Microfin", "Mainboard", "30", 315.44, "Reported", "Finalised"],
+["2027-01-21", "2027-01-21", "Carlsberg India", "Mainboard", "30", 550.92, "Reported", "Scheduled"],
+["2027-01-24", "2027-01-25", "Jio Platforms", "Mainboard", "90", 4054.93, "Confirmed", "Finalised"],
+["2027-01-24", "2027-01-25", "Paras Healthcare", "Mainboard", "90", 326.25, "Reported", "Finalised"],
+["2027-01-26", "2027-01-27", "Core4 Engineers", "SME", "90", 7.18, "Confirmed", "Scheduled"],
+["2027-01-27", "2027-01-27", "EAAA India Alternatives", "Mainboard", "90", null, "Not stated", "Scheduled"],
+["2027-01-28", "2027-01-28", "BLS Polymers", "Mainboard", "90", null, "Not stated", "Scheduled"],
+["2027-01-28", "2027-01-28", "SFC Environmental Technologies", "Mainboard", "90", null, "Not stated", "Scheduled"],
+["2027-01-31", "2027-02-01", "M.K. Sons Fine Jewels", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-02-01", "2027-02-01", "Bombay Coated and Special Steels", "Mainboard", "90", 27.05, "Confirmed", "Finalised"],
+["2027-02-02", "2027-02-02", "Johnsoncab Electricals", "SME", "90", 7.95, "Reported", "Scheduled"],
+["2027-02-21", "2027-02-22", "Crystal Crop Protection", "Mainboard", "90", 67.98, "Confirmed", "Finalised"],
+["2027-02-23", "2027-02-23", "Mahanadi Coalfields", "Mainboard", "90", 1147.63, "Confirmed", "Finalised"],
+["2027-03-01", "2027-03-01", "Foodlink F&B Holdings (India)", "Mainboard", "90", 81.0, "Reported", "Finalised"],
+["2027-03-04", "2027-03-04", "Matangi Rubber", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-07", "2027-03-08", "Swara Baby Products", "Mainboard", "90", 119.81, "Reported", "Finalised"],
+["2027-03-07", "2027-03-08", "Monomark Engineering", "Mainboard", "90", 26.3, "Reported", "Finalised"],
+["2027-03-08", "2027-03-08", "Encube Ethicals", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-09", "2027-03-09", "Integris Medtech", "Mainboard", "90", 250.34, "Confirmed", "Finalised"],
+["2027-03-09", "2027-03-09", "TMC Transformers (India)", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-09", "2027-03-09", "Travelstack Tech", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-11", "2027-03-11", "Milestone Gears", "Mainboard", "90", 146.25, "Reported", "Finalised"],
+["2027-03-14", "2027-03-15", "InCred Holdings", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-14", "2027-03-15", "Veritas Finance", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-16", "2027-03-16", "PRISM (OYO)", "Mainboard", "90", 753.5, "Reported", "Finalised"],
+["2027-03-16", "2027-03-16", "Atomberg Technologies", "Mainboard", "90", null, "Not stated", "Finalised"],
+["2027-03-21", "2027-03-22", "Svatantra Microfin", "Mainboard", "90", 315.44, "Reported", "Finalised"],
+["2027-03-22", "2027-03-22", "Carlsberg India", "Mainboard", "90", 550.92, "Reported", "Scheduled"]
+];
+const show=6;
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(new Date());
+const day=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const wk=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'short',timeZone:'UTC'});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const list=document.getElementById('list');
+const next=rows.filter(r=>r[1]>=today).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:(b[5]||0)-(a[5]||0)).slice(0,show);
+for(const [end,first,name,seg,t,half,label,status] of next){
+  const li=el('li'),d=el('div','d',day(first)),n=el('div','n',name),v=el('div','v',half?'\u20B9'+half.toLocaleString('en-IN',{maximumFractionDigits:half<100?1:0})+' cr':'Not stated');
+  d.append(el('span','s',wk(first)));
+  n.append(el('span','s',t+'-day lock-in'+(end!==first?', ends '+day(end):'')+(seg==='SME'?', SME':'')+(status==='Scheduled'?', date not final':'')));
+  if(half)v.append(el('span','s','Book: '+label.toLowerCase()));
+  li.append(d,n,v);list.append(li);
+}
+if(!next.length){const li=el('li');li.style.display='block';li.textContent='No unlocks left in this list. See the full calendar on IPO Scouter.';list.append(li)}
+}
+</script></body></html>
