@@ -23,13 +23,12 @@ a:focus-visible{outline:2px solid #0A7A52;outline-offset:2px}
 <header><h1 id="t">Next IPO anchor unlocks</h1><p>First trading session after each lock-in ends, and half the anchor book at issue price.</p></header>
 <ol id="list"></ol>
 <footer><p>Shares become free to sell; that does not mean they will be sold. Values are calculated. Information only, not advice.</p>
-<p>Data as of 22 Dec 2026. Source: <a href="https://iposcouter.com/anchor-lock-in-dates/" target="_blank" rel="noopener">IPO Scouter anchor lock-in dates</a></p></footer>
+<p>Data as of 25 Dec 2026. Source: <a href="https://iposcouter.com/anchor-lock-in-dates/" target="_blank" rel="noopener">IPO Scouter anchor lock-in dates</a></p></footer>
 </section>
 <script>
 {
 // lock-in end, first session, IPO, segment, tranche days, half book in Rs crore, anchor book label, allotment date status
 const rows=[
-["2026-12-23", "2026-12-23", "Crystal Crop Protection", "Mainboard", "30", 67.98, "Confirmed", "Finalised"],
 ["2026-12-25", "2026-12-28", "Mahanadi Coalfields", "Mainboard", "30", 1147.63, "Confirmed", "Finalised"],
 ["2026-12-27", "2026-12-28", "Elevate Campuses", "Mainboard", "90", 472.5, "Confirmed", "Finalised"],
 ["2026-12-27", "2026-12-28", "Swastika Infra", "Mainboard", "90", 24.13, "Confirmed", "Finalised"],
@@ -66,7 +65,8 @@ const rows=[
 ["2027-01-19", "2027-01-19", "Sahajanand Medical Technologies", "Mainboard", "90", 70.03, "Confirmed", "Finalised"],
 ["2027-01-19", "2027-01-19", "Shellz India", "SME", "90", 8.1, "Confirmed", "Finalised"],
 ["2027-01-20", "2027-01-20", "Svatantra Microfin", "Mainboard", "30", 315.44, "Reported", "Finalised"],
-["2027-01-21", "2027-01-21", "Carlsberg India", "Mainboard", "30", 550.92, "Reported", "Scheduled"],
+["2027-01-21", "2027-01-21", "Carlsberg India", "Mainboard", "30", 550.92, "Reported", "Finalised"],
+["2027-01-22", "2027-01-22", "Anjali LabTech", "Mainboard", "30", 165.0, "Calculated", "Finalised"],
 ["2027-01-24", "2027-01-25", "Jio Platforms", "Mainboard", "90", 4054.93, "Confirmed", "Finalised"],
 ["2027-01-24", "2027-01-25", "Paras Healthcare", "Mainboard", "90", 326.25, "Reported", "Finalised"],
 ["2027-01-26", "2027-01-27", "Core4 Engineers", "SME", "90", 7.18, "Confirmed", "Scheduled"],
@@ -91,8 +91,9 @@ const rows=[
 ["2027-03-14", "2027-03-15", "Veritas Finance", "Mainboard", "90", null, "Not stated", "Finalised"],
 ["2027-03-16", "2027-03-16", "PRISM (OYO)", "Mainboard", "90", 753.5, "Reported", "Finalised"],
 ["2027-03-16", "2027-03-16", "Atomberg Technologies", "Mainboard", "90", null, "Not stated", "Finalised"],
-["2027-03-21", "2027-03-22", "Svatantra Microfin", "Mainboard", "90", 315.44, "Reported", "Finalised"],
-["2027-03-22", "2027-03-22", "Carlsberg India", "Mainboard", "90", 550.92, "Reported", "Scheduled"]
+["2027-03-21", "2027-03-23", "Svatantra Microfin", "Mainboard", "90", 315.44, "Reported", "Finalised"],
+["2027-03-22", "2027-03-23", "Carlsberg India", "Mainboard", "90", 550.92, "Reported", "Finalised"],
+["2027-03-23", "2027-03-23", "Anjali LabTech", "Mainboard", "90", 165.0, "Calculated", "Finalised"]
 ];
 const show=6;
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(new Date());
